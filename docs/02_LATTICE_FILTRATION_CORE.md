@@ -8,7 +8,7 @@ Target commit: [`Deicyde/alpoge-dec14@e4d4ff2f`](https://github.com/Deicyde/alpo
 
 Once `w423685 : w026558` ([`P/M91195.lean#L9-L11`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M91195.lean#L9-L11)) produces the core witness `w016441`, both `project-zeros` (ERH / Artin / Dedekind) and `project-11` / `project-06` / `project-zilber-pink` (effective `abc`, Roth, Vojta, Zilber–Pink) operate inside a shared **continuous valued modular lattice** equipped with **antitone $\mathbb{R}$-filtrations** and an **inf-convolution product `⊞₂`**.
 
-Notably, direct inspection of this shared core corroborates Peter Scholze's Dec 14, 2026 edit on [MathOverflow #519575](https://mathoverflow.net/questions/518553/would-a-shtuka-over-operatornamespec-bbb-z-prove-effective-results-in-numbe/519575#519575) reporting that Alpöge confirmed no definition of shtukas over $\operatorname{Spec}\mathbb{Z}$ appears in this release. Instead, the shared bridge is a continuous-valuation slope/filtration theory reminiscent of Harder–Narasimhan filtrations, Bost–Chen Arakelov slope theory, and von Neumann continuous geometry.
+Notably, direct inspection of this shared core corroborates Peter Scholze's Dec 14, 2026 edit on [MathOverflow #519575](https://mathoverflow.net/questions/518553/would-a-shtuka-over-operatornamespec-bbb-z-prove-effective-results-in-numbe/519575#519575) reporting that Alpöge confirmed no definition of shtukas over $\mathrm{Spec}\,\mathbb{Z}$ appears in this release. Instead, the shared bridge is a continuous-valuation slope/filtration theory reminiscent of Harder–Narasimhan filtrations, Bost–Chen Arakelov slope theory, and von Neumann continuous geometry.
 
 ---
 
@@ -25,7 +25,7 @@ In [`Arithmetic/project-zeros/src/P/M77897.lean#L14-L65`](https://github.com/Dei
 | `w112386` | [`P/M77897.lean#L21-L23`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L21-L23) | Rigidity / equality criterion: if $x.\mathrm{step}(a) \le y.\mathrm{step}(a)$ for all $a$ and $y.\mathrm{v463997} \le x.\mathrm{v463997}$, then $x = y$. |
 | `w044329` | [`P/M77897.lean#L25-L27`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L25-L27) | Characterization of `x ⊞₂ y = z` via filtration subadditivity and degree bound $z.\mathrm{v463997} \le x.\mathrm{v463997} + y.\mathrm{v463997}$. |
 | `w523642` | [`P/M77897.lean#L29-L47`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L29-L47) | Conditional associativity $(x \boxplus_2 y) \boxplus_2 z = x \boxplus_2 (y \boxplus_2 z)$ under finite-sup distributivity. |
-| `w465886` | [`P/M77897.lean#L49-L50`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L49-L50) | Tail vanishing: $\operatorname{val}(y.\mathrm{step}(a)) \to 0$ as $a \to +\infty$. |
+| `w465886` | [`P/M77897.lean#L49-L50`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L49-L50) | Tail vanishing: $\mathrm{val}(y.\mathrm{step}(a)) \to 0$ as $a \to +\infty$. |
 
 ### 2.2 Step-Function Discretization & Integral Identities (`P/M65838.lean`)
 
@@ -35,8 +35,8 @@ In [`Arithmetic/project-zeros/src/P/M77897.lean#L14-L65`](https://github.com/Dei
 
 [`Arithmetic/project-zeros/src/P/M59184.lean#L16-L40`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M59184.lean#L16-L40) equips the filtration space `W.M.F` with a metric and contractive operators:
 - **Contractive convolution (`w478103`, `w834225`, lines 16–19):**
-  $$\operatorname{dist}(x \boxplus_2 y,\, x \boxplus_2 y') \le \operatorname{dist}(y, y'), \qquad \operatorname{dist}(x \boxplus_2 y,\, x' \boxplus_2 y) \le \operatorname{dist}(x, x').$$
-- **Subadditive norm (`w342624`, line 20):** $\operatorname{w225675}(x \boxplus_2 y) \le \operatorname{w225675}(x) + \operatorname{w225675}(y)$.
+  $$\mathrm{dist}(x \boxplus_2 y,\, x \boxplus_2 y') \le \mathrm{dist}(y, y'), \qquad \mathrm{dist}(x \boxplus_2 y,\, x' \boxplus_2 y) \le \mathrm{dist}(x, x').$$
+- **Subadditive norm (`w342624`, line 20):** $\mathrm{w225675}(x \boxplus_2 y) \le \mathrm{w225675}(x) + \mathrm{w225675}(y)$.
 - **1-Lipschitz idempotent projection (`w207485`, `w348128`, `w845051`, `w475878`, lines 24–30):** `w831599 Z` is a non-expansive projection onto the closed `⊞₂`- and `ℝ≥0`-cone (`w005887`, `w979112`, lines 36–39) determined by a partition/observable `Z : w131897 → Γ`.
 
 ### 2.4 Dense Isometric `Core` Completions (`P/M07851.lean`)

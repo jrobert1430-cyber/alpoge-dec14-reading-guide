@@ -47,7 +47,7 @@ The definitions live in [`Arithmetic/project-zeros/src/P/M32970.lean#L11-L34`](h
    $$T(x_0, x_1, x_2, x_3) = \frac{1}{2^h} \sum_{a, b \in [2^p]} \sum_{c, d \in [2^{N-p}]} A_0(x_0, a, c)\, A_1(x_1, a, d)\, A_2(x_2, b, d)\, A_3(x_3, b, c).$$
    Note that any single such tensor has bond-cut rank at most $\min(2^{2p}, 2^{2(N-p)}) \le 2^N$ along at least one of the two cuts of the 4-cycle.
 
-3. **Approximate Modulo-$\mathbb{Z}$ Representation (`w746401`, lines 24–26):**
+3. **Approximate Modulo $\mathbb{Z}$ Representation (`w746401`, lines 24–26):**
    For parameters $N, J \in \mathbb{N}$ and $\theta, \text{acc} \in \mathbb{R}$, $\text{w746401}(N, J, \theta, \text{acc})$ asserts that there exist $J$ tensor networks $t_1, \dots, t_J \in \text{w737099}(N)$ and an arbitrary integer wrap-around function $Z : [2^N]^4 \to \mathbb{Z}$ such that for all $x \in [2^N]^4$:
    $$\left| \theta \cdot \delta_{C_4}(x) - \sum_{j=1}^{J} T_j(x) - Z(x) \right| \le \text{acc}.$$
 
@@ -57,9 +57,9 @@ The definitions live in [`Arithmetic/project-zeros/src/P/M32970.lean#L11-L34`](h
 
 ---
 
-## 3. Why Modulo-$\mathbb{Z}$ Approximation Is Non-Trivial
+## 3. Why Modulo $\mathbb{Z}$ Approximation Is Non-Trivial
 
-Over $\mathbb{R}$ without integer wrap-around, separating a rank-$2^{2N}$ matrix from a sum of $J$ rank-$\le 2^N$ matrices is elementary (requiring $J \ge 2^N$ for exact representation). Allowing an arbitrary integer tensor $Z : [2^N]^4 \to \mathbb{Z}$—equivalently, approximating the phase function $e^{2\pi i \theta \delta_{C_4}(x)}$ or $(-1)^{\delta_{C_4}(x)}$ on the torus $\mathbb{R}/\mathbb{Z}$—invalidates standard linear-algebraic rank, SVD, and trace-norm arguments.
+Over $\mathbb{R}$ without integer wrap-around, separating a matrix of rank $2^{2N}$ from a sum of $J$ matrices of rank $\le 2^N$ is elementary (requiring $J \ge 2^N$ for exact representation). Allowing an arbitrary integer tensor $Z : [2^N]^4 \to \mathbb{Z}$—equivalently, approximating the phase function $e^{2\pi i \theta \delta_{C_4}(x)}$ or $(-1)^{\delta_{C_4}(x)}$ on the torus $\mathbb{R}/\mathbb{Z}$—invalidates standard linear-algebraic rank, SVD, and trace-norm arguments.
 
 Consequently, `w026558` is a quantitative **exponential lower bound on approximate mod-1 4-cycle ternary tensor-network rank**.
 
