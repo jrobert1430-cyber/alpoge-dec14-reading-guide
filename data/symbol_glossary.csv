@@ -1,0 +1,31 @@
+symbol,file,lines,kind,mathematical_role
+w569298,Arithmetic/project-zeros/src/P/M44547.lean,17-20,theorem,ERH entry point constructing core witness w016441 from w423685
+w148654,Arithmetic/project-11/src/P/M14770.lean,8-10,theorem,Rational abc entry point constructing core witness w016441 from w423685
+w423685,Arithmetic/project-zeros/src/P/M91195.lean,9-11,theorem,Master bottleneck theorem proving w026558 by contradiction via v211985
+w747749,Arithmetic/project-zeros/src/P/M32970.lean,11-12,def,4-cycle crossing-wire identity tensor delta_C4(x) = 1[x0 = x2 and x1 = x3] on [2^N]^4
+w737099,Arithmetic/project-zeros/src/P/M32970.lean,14-18,structure,4-cycle SignType ({-1,0,+1}) tensor network with bond dims 2^p and 2^(N-p) and scale 2^(-h)
+w737099.v080867,Arithmetic/project-zeros/src/P/M32970.lean,20-22,def,Contraction value of a 4-cycle SignType tensor network divided by 2^h
+w746401,Arithmetic/project-zeros/src/P/M32970.lean,24-26,def,Approximate mod-Z representation of theta * delta_C4 by a sum of J 4-cycle tensor networks
+w026558,Arithmetic/project-zeros/src/P/M32970.lean,28-30,def,Master proposition: exponential lower bound on approximate mod-Z 4-cycle SignType tensor-network rank
+w856709,Arithmetic/project-zeros/src/P/M32970.lean,32-34,def,Dyadic rescaled form of w026558 with theta = 1/2 and accuracy 2^(-CN)
+w746401.w765033,Arithmetic/project-zeros/src/P/M32970.lean,36-45,theorem,Dyadic scaling lemma multiplying theta and accuracy by 2^k
+v211985,Arithmetic/project-zeros/src/P/M22157.lean,18-53,theorem,Contradiction theorem refuting small-rank mod-Z approximation using comparator networks and Fin 4 contractions
+w085452,Arithmetic/project-zeros/src/Q/M01956.lean,11-12,def,Single compare-exchange (min/max) layer along a hypercube direction
+v424760,Arithmetic/project-zeros/src/Q/M01956.lean,13-17,def,Key-injectivity invariant along a list of hypercube comparator layers
+w331293,Arithmetic/project-zeros/src/Q/M01956.lean,18-20,def,Existence of a depth <= (u+1)^2 hypercube comparator network certifying monotone key-injectivity
+w412903,Arithmetic/project-zeros/src/P/M00010.lean,28-29,def,Cut/interior re-indexing map on Fin 4 -> V parameterized by horizontal/vertical cut (row : Bool)
+w936140,Arithmetic/project-zeros/src/P/M00010.lean,33-42,lemma,Factorization of sums over (Fin 4 -> V) into cut and interior sums
+w560912,Arithmetic/project-zeros/src/P/M77897.lean,14-16,type,Space of antitone R-filtrations x.step : R -> L in a continuous valued modular lattice [w694147 L]
+w570824,Arithmetic/project-zeros/src/P/M77897.lean,16-19,theorem,Harder-Narasimhan inf-convolution inequality: x.step a inf y.step b <= (x boxplus_2 y).step (a + b)
+w112386,Arithmetic/project-zeros/src/P/M77897.lean,21-23,theorem,Rigidity criterion: pointwise <= and reverse degree inequality imply x = y
+w044329,Arithmetic/project-zeros/src/P/M77897.lean,25-27,theorem,Characterization of x boxplus_2 y = z via subadditivity and degree bound
+w523642,Arithmetic/project-zeros/src/P/M77897.lean,29-47,theorem,Associativity of inf-convolution boxplus_2 under finite-sup distributivity
+w465886,Arithmetic/project-zeros/src/P/M77897.lean,49-50,theorem,Tail vanishing of filtration valuation val (y.step a) -> 0 as a -> +infinity
+w095602,Arithmetic/project-zeros/src/P/M65838.lean,12-42,theorem,Exact integral-to-grid-sum identity for mesh-delta step functions on R
+w478103,Arithmetic/project-zeros/src/P/M59184.lean,16-17,theorem,Non-expansiveness of boxplus_2 in the right argument: dist (x boxplus_2 y) (x boxplus_2 y') <= dist y y'
+w834225,Arithmetic/project-zeros/src/P/M59184.lean,18-19,theorem,Non-expansiveness of boxplus_2 in the left argument: dist (x boxplus_2 y) (x' boxplus_2 y) <= dist x x'
+w207485,Arithmetic/project-zeros/src/P/M59184.lean,24-25,theorem,1-Lipschitz continuity of projection w831599 Z on W.M.F
+Core,Arithmetic/project-zeros/src/P/M07851.lean,15-22,structure,Dense isometric completion Core W preserving boxplus_2 and scaling
+w188693,Arithmetic/project-zeros/src/P/M07851.lean,34,theorem,Isometry of the dense Core embedding c.v133105 : c.W'.M.F -> W.M.F
+w892685,Arithmetic/project-zeros/src/P/M74735.lean,25-29,theorem,Unipotent SL_2(Z) matrix action !![1, v; 0, 1] on filtration tuples
+w482066,Arithmetic/project-zeros/src/P/M74735.lean,31-40,theorem,Logarithmic height/degree inequality under unipotent SL_2(Z) action
