@@ -1,8 +1,8 @@
-# Reading Guide & Static Audit of `Deicyde/alpoge-dec14`
+# Community Starting Map & Static Audit of `Deicyde/alpoge-dec14`
 
-An open mathematical reading guide, symbol glossary, statement-fidelity audit, and reproducible static-hygiene check for [`Deicyde/alpoge-dec14`](https://github.com/Deicyde/alpoge-dec14) (commit `e4d4ff2f`), the unofficial mirror of the 14 Lean 4 tarballs published on Andrew Sutherland's [verification page](https://math.mit.edu/~drew/alpoge-anon-claude/) for the Alpöge–Anonymous–Claude proofs (Lean `v4.34.1`, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`).
+An open **community starting map**, symbol glossary, statement-fidelity audit, and reproducible static-hygiene check for [`Deicyde/alpoge-dec14`](https://github.com/Deicyde/alpoge-dec14) (commit `e4d4ff2f`), the unofficial mirror of the 14 Lean 4 tarballs published on Andrew Sutherland's [verification page](https://math.mit.edu/~drew/alpoge-anon-claude/) for the Alpöge–Anonymous–Claude proofs (Lean `v4.34.1`, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`).
 
-> **Scope & Verification Principle:** Every mathematical claim in this repository is directly verifiable from the public Lean source files at commit `e4d4ff2f` via the cited file paths and line numbers, or reproduced by running [`scripts/static_hygiene_audit.py`](scripts/static_hygiene_audit.py) on a local clone. Because `Deicyde/alpoge-dec14` currently carries no open-source license, this guide quotes only minimal identifier and type-signature snippets for scholarly commentary and links directly to the upstream files.
+> **Scope & Verification Principle:** This repository is a **starting map**—not a complete de-obfuscation of the 6M-line corpus. It documents the shared entry points, translates the master bottleneck statement and core lattice primitives, and provides a reproducible static audit so mathematicians and Lean auditors can orient themselves quickly and contribute further translations. Every claim is directly verifiable from the public Lean source files at commit `e4d4ff2f` via the cited file paths and line numbers, or reproduced by running [`scripts/static_hygiene_audit.py`](scripts/static_hygiene_audit.py) on a local clone. Because `Deicyde/alpoge-dec14` currently carries no open-source license, this guide quotes only minimal identifier and type-signature snippets for scholarly commentary and links directly to the upstream files.
 
 ---
 
@@ -30,6 +30,14 @@ An open mathematical reading guide, symbol glossary, statement-fidelity audit, a
 | [`docs/04_STATIC_HYGIENE_AUDIT.md`](docs/04_STATIC_HYGIENE_AUDIT.md) | Reproducible file/line counts, SHA-256 deduplication, cross-project module overlap (`1,844` shared module paths), obfuscation metrics, and static security scan. |
 | [`data/symbol_glossary.csv`](data/symbol_glossary.csv) | Lookup table mapping key obfuscated identifiers (`wNNNNNN` / `vNNNNNN` / `MNNNNN.lean`) to file/line anchors and mathematical roles. |
 | [`scripts/static_hygiene_audit.py`](scripts/static_hygiene_audit.py) | Zero-dependency Python 3 script reproducing all static-hygiene, deduplication, and SHA-256 overlap counts in `docs/04_STATIC_HYGIENE_AUDIT.md`. |
+
+---
+
+## Open Community Translation Targets
+
+Contributions (PRs expanding `data/symbol_glossary.csv` or adding module-level expositions) are welcome. The two highest-leverage next targets are:
+1. **Proof of `w026558`:** Translating the contradiction proof `v211985` in [`P/M22157.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M22157.lean) (and its comparator-network / `Fin 4` contraction lemmas in `Q/M01956.lean` and `P/M00010.lean`) into human-readable mathematics.
+2. **Downstream Bridges from `w016441`:** Tracing how `w016441` bridges into `ExtendedRiemannHypothesis.lean` (downstream of [`P/M44547.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M44547.lean)) and into `AbcInequalityRationals.lean` (downstream of [`P/M14770.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-11/src/P/M14770.lean)).
 
 ---
 
