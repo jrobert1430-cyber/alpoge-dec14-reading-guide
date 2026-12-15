@@ -28,6 +28,7 @@ An open **community starting map**, symbol glossary, statement-fidelity audit, a
 | [`docs/02_LATTICE_FILTRATION_CORE.md`](docs/02_LATTICE_FILTRATION_CORE.md) | Reading map for the continuous valued modular lattice, Harder–Narasimhan $\mathbb{R}$-filtrations (`⊞₂`), metric projections, dense `Core`, and `SL₂(ℤ)` layer. |
 | [`docs/03_STATEMENT_FIDELITY_AUDIT.md`](docs/03_STATEMENT_FIDELITY_AUDIT.md) | Statement-by-statement anti-vacuity audit across all 41 published statements and summary of independent kernel-verification assumptions. |
 | [`docs/04_STATIC_HYGIENE_AUDIT.md`](docs/04_STATIC_HYGIENE_AUDIT.md) | Reproducible file/line counts, SHA-256 deduplication, cross-project module overlap (`1,844` shared module paths), obfuscation metrics, and static security scan. |
+| [`docs/05_Q_TO_P_SPECTRAL_BRIDGE.md`](docs/05_Q_TO_P_SPECTRAL_BRIDGE.md) | Verified 4-stage bridge connecting `w026558`, the `Q/`-layer `w552359` placed-tensor / Tychonoff multiplicative-character extractor, ultrafilter limits, `w016441`, prime-indexed `v746865`, and `ERH` non-vanishing (`P/M87040.lean`). |
 | [`data/symbol_glossary.csv`](data/symbol_glossary.csv) | Lookup table mapping key obfuscated identifiers (`wNNNNNN` / `vNNNNNN` / `MNNNNN.lean`) to file/line anchors and mathematical roles. |
 | [`scripts/static_hygiene_audit.py`](scripts/static_hygiene_audit.py) | Zero-dependency Python 3 script reproducing all static-hygiene, deduplication, and SHA-256 overlap counts in `docs/04_STATIC_HYGIENE_AUDIT.md`. |
 

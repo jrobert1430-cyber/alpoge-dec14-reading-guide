@@ -29,3 +29,18 @@ Core,Arithmetic/project-zeros/src/P/M07851.lean,15-22,structure,Dense isometric 
 w188693,Arithmetic/project-zeros/src/P/M07851.lean,34,theorem,Isometry of the dense Core embedding c.v133105 : c.W'.M.F -> W.M.F
 w892685,Arithmetic/project-zeros/src/P/M74735.lean,25-29,theorem,Unipotent SL_2(Z) matrix action !![1, v; 0, 1] on filtration tuples
 w482066,Arithmetic/project-zeros/src/P/M74735.lean,31-40,theorem,Logarithmic height/degree inequality under unipotent SL_2(Z) action
+v949032,Arithmetic/project-zeros/src/Q/M15940.lean,11-13,def,Strassen tensor restriction preorder S <= T (componentwise linear maps)
+w049739,Arithmetic/project-zeros/src/Q/M15940.lean,23-24,def,Walsh-Hadamard matrix (-1)^<x,y> on F_2^n (v188849 n)
+Cone,Arithmetic/project-zeros/src/Q/M19235.lean,13-20,structure,Closed translation-invariant convex cone of bounded functionals on a monoid
+Cone.v600148,Arithmetic/project-zeros/src/Q/M19235.lean,24-28,lemma,Tychonoff compactness of the normalized cone slice {f in C | f 1 = 1}
+Cone.w768470,Arithmetic/project-zeros/src/Q/M19235.lean,73-125,lemma,Spectral dichotomy for translation on a compact convex cone
+Cone.v490912,Arithmetic/project-zeros/src/Q/M19235.lean,127-172,theorem,Exact multiplicative character extraction g(S*U) = g(S)*g(U) via compactness
+w662671,Arithmetic/project-zeros/src/Q/M38425.lean,108-116,structure,Monoid of K-valued placed tensors (V -> X) -> K under Kronecker product
+v100803,Arithmetic/project-zeros/src/Q/M38425.lean,121-124,structure,Monotone-for-<= subadditive zero-preserving functional on placed tensors
+w467740,Arithmetic/project-zeros/src/Q/M38425.lean,205-207,structure,Multiplicative character on placed tensors (phi(1)=1 and phi(S*T)=phi(S)*phi(T))
+v100803.v657442,Arithmetic/project-zeros/src/Q/M38425.lean,209-214,theorem,Inequality-preserving extraction of a multiplicative character w467740
+w457423,Arithmetic/project-zeros/src/P/M37296.lean,28-61,theorem,Contrapositive bridge: failure of w026558 refutes existence of Flat tensor functional
+w928997.q,Arithmetic/project-zeros/src/P/M30288.lean,27-33,def,Ultrafilter (N x N) limit of integral-tensor valuations bounded by Flat functional F
+v452872,Arithmetic/project-zeros/src/P/M27339.lean,26-29,theorem,Constructs continuous modular-lattice witness w016441 from Flat witness w039973
+v359527.w606551,Arithmetic/project-zeros/src/P/M27266.lean,35-63,theorem,Constructs prime-indexed adelic object v746865 from lattice witness
+w697485,Arithmetic/project-zeros/src/P/M87040.lean,16-17,def,ERH nonvanishing target: (s-1)*dedekindZeta K s != 0 on Re(s) > 1/2 for all number fields K
