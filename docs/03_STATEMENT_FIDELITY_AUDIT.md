@@ -37,7 +37,7 @@ The following statement files contain **zero** occurrences of `sInf`, `sSup`, `f
 | [`project-03/src/Statements/SkolemProblem.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-03/src/Statements/SkolemProblem.lean) | 181 | Explicit decidability of linear recurrence zero-testing. |
 | [`project-03/src/Statements/SkolemPositivity.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-03/src/Statements/SkolemPositivity.lean) | 213 | Explicit decidability of linear recurrence positivity. |
 
-*(Plus `ArtinHolomorphy.lean` at 60 lines, which uses `Nat.card` only on finite Galois groups, and `AbcInequalityFields.lean` at 87 lines, where `finsum` is taken over finite sets of places.)*
+*(Plus `ArtinHolomorphy.lean` at 60 lines, which uses `Nat.card` only on finite Galois groups, and `AbcInequalityFields.lean` at 87 lines, which uses `finrank` on finite-dimensional field extensions and `∑ᶠ` / `finsum` over finite sets of places.)*
 
 ---
 
@@ -47,7 +47,7 @@ Manual inspection of the heaviest scheme-theoretic and `sInf`/`sSup`-using state
 
 | Statement File | Potential Trap Primitive(s) | Audit Finding |
 |---|---|---|
-| [`project-02/src/Statements/BogomolovMiyaokaYau.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-02/src/Statements/BogomolovMiyaokaYau.lean) (329 lines) | `sInf`, `Nat.card`, `finrank` | Explicitly bundles `GlobalModel`, `SectionIdentities`, `DegreeIdentities`, `NodeIdentities`, `RankEq`, and `FibreIdentities`, and guards `sInf (insert (2 * C.genus - 2) ...)` against empty-set collapse. |
+| [`project-02/src/Statements/BogomolovMiyaokaYau.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-02/src/Statements/BogomolovMiyaokaYau.lean) (329 lines) | `sInf`, `Nat.card`, `finrank`, `∑ᶠ` | Explicitly bundles `GlobalModel`, `SectionIdentities`, `DegreeIdentities`, `NodeIdentities`, `RankEq`, and `FibreIdentities`, and guards `sInf (insert (2 * C.genus - 2) ...)` against empty-set collapse. |
 | [`project-03/src/Statements/HeightConjecture.lean#L279-L308`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-03/src/Statements/HeightConjecture.lean#L279-L308) (310 lines) | `sInf`, `finrank` | `Statement` explicitly bundles `DegreeIsStable` and `AllVarietiesOccurInFamilies` to prevent vacuous model instantiation. |
 | [`project-01/src/Statements/LangSilvermanConjecture.lean#L68-L88`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-01/src/Statements/LangSilvermanConjecture.lean#L68-L88) (378 lines) | `sInf`, `finrank` | `sInf` is taken in `EReal` (where `sInf ∅ = ⊤`), preventing silent `0`-collapse on empty sets. |
 | [`project-06/src/Statements/VojtaConjecture.lean#L99-L386`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-06/src/Statements/VojtaConjecture.lean#L99-L386) (388 lines) | `finsum`, `finrank` | Place sums (`finsum` over `HeightOneSpectrum (𝓞 F)`) have mathematically finite support. |
@@ -58,6 +58,6 @@ Manual inspection of the heaviest scheme-theoretic and `sInf`/`sSup`-using state
 ### Tier 3: Recommended Community Follow-Up Checks
 
 1. **`SzpiroConjecture.lean` / `SzpiroConjectureSharp.lean`** ([`project-05/src/Statements/SzpiroConjecture.lean#L48-L160`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-05/src/Statements/SzpiroConjecture.lean#L48-L160)):
-   `minDiscOrd` and `conductorExponent := sInf (oggValues E)` are mathematically nonempty for every non-singular elliptic curve, but `oggValues E ≠ ∅` is not explicitly asserted inside `Statement`. Proving a standalone Mathlib-only lemma `∀ E, (oggValues E).Nonempty` is a clean, low-effort community verification target.
+   `minDiscOrd` and `conductorExponent := sInf (oggValues E)` are mathematically nonempty for every non-singular elliptic curve (the file also uses `finrank`, `∑ᶠ`, and `∏ᶠ`), but `oggValues E ≠ ∅` is not explicitly asserted inside `Statement`. Proving a standalone Mathlib-only lemma `∀ E, (oggValues E).Nonempty` is a clean, low-effort community verification target.
 2. **`SharpMordellConjecture.lean`** ([`project-02/src/Statements/SharpMordellConjecture.lean`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-02/src/Statements/SharpMordellConjecture.lean), 785 lines + 552-line `Definitions`):
    As the longest statement file in the corpus, it merits dedicated human arithmetic-geometry review and explicit non-vacuity ground-instance checks (`∃` concrete curves satisfying all bundled hypotheses).

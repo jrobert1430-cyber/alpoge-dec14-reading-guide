@@ -59,7 +59,7 @@ The definitions live in [`Arithmetic/project-zeros/src/P/M32970.lean#L11-L34`](h
 
 ## 3. Why Modulo $\mathbb{Z}$ Approximation Is Non-Trivial
 
-Over $\mathbb{R}$ without integer wrap-around, separating a matrix of rank $2^{2N}$ from a sum of $J$ matrices of rank $\le 2^N$ is elementary (requiring $J \ge 2^N$ for exact representation). Allowing an arbitrary integer tensor $Z : [2^N]^4 \to \mathbb{Z}$—equivalently, approximating the phase function $e^{2\pi i \theta \delta_{C_4}(x)}$ or $(-1)^{\delta_{C_4}(x)}$ on the torus $\mathbb{R}/\mathbb{Z}$—invalidates standard linear-algebraic rank, SVD, and trace-norm arguments.
+Even over $\mathbb{R}$ without integer wrap-around, separating $\delta_{C_4}$ from a sum of $J$ 4-cycle tensor networks is already subtle because each term can split its bond dimensions $(2^p, 2^{N-p})$ differently across the two cuts, so naive single-cut matrix-rank subadditivity does not immediately apply. Allowing an arbitrary integer wrap-around tensor $Z : [2^N]^4 \to \mathbb{Z}$—equivalently, approximating the phase function $e^{2\pi i \theta \delta_{C_4}(x)}$ or $(-1)^{\delta_{C_4}(x)}$ on the torus $\mathbb{R}/\mathbb{Z}$—further invalidates standard linear-algebraic rank, SVD, and trace-norm arguments.
 
 Consequently, `w026558` is a quantitative **exponential lower bound on approximate mod-1 4-cycle ternary tensor-network rank**.
 

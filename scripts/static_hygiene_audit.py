@@ -182,8 +182,10 @@ def main(argv: list[str]) -> int:
         print(f"Raw lines / size:          {result['raw_lines']:,} ({result['raw_mb']} MB / {result['raw_mib']} MiB)")
         print(f"Unique lines / size:       {result['unique_lines']:,} ({result['unique_mb']} MB / {result['unique_mib']} MiB)")
         print(f"Unique by subdir:          {result['unique_by_subdir']}")
-        print(f"4-project shared paths:    {result['flagship_4_project_shared_module_paths']:,}")
-        print(f"4-project SHA-256 overlap: {result['flagship_4_project_sha256_overlap']:,}")
+        shared_paths = result["flagship_4_project_shared_module_paths"]
+        sha_overlap = result["flagship_4_project_sha256_overlap"]
+        print(f"4-project shared paths:    {f'{shared_paths:,}' if shared_paths is not None else 'N/A (missing flagship project)'}")
+        print(f"4-project SHA-256 overlap: {f'{sha_overlap:,}' if sha_overlap is not None else 'N/A (missing flagship project)'}")
         print(f"Files with comments:       {result['files_with_comments']}")
         print(
             f"Obfuscated proof files:    {result['proof_files_with_obfuscated_ids']:,} / "

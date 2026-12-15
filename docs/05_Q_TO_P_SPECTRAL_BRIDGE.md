@@ -31,7 +31,7 @@ Stage 3: Flat Geometric Functionals → Ultrafilter Limit → Lattice & Adelic C
            ▼
 Stage 4: Arithmetic Payoffs
   ├─ Analytic (P/M44547, P/M87040, P/M80051): holomorphic continuation & nonvanishing
-  │    of (s − 1) ζ_K(s) on Re(s) > 1/2 (w697485 = ERH) + Galois/Artin Euler factors
+  │    of (s − 1) ζ_K(s) on Re(s) > 1/2 (w697485, ERH-type nonvanishing target) + Galois/Artin Euler factors
   └─ Diophantine (project-11/P/M14770, P/M74735): unipotent SL₂(ℤ) height bounds → abc(ℚ), Vojta
 ```
 

@@ -20,7 +20,7 @@ In [`Arithmetic/project-zeros/src/P/M77897.lean#L14-L65`](https://github.com/Dei
 
 | Identifier | File & Lines | Mathematical Role |
 |---|---|---|
-| `w560912 L` | [`P/M77897.lean#L16`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L16) | Space of antitone $\mathbb{R}$-filtrations `x.step : ℝ → L` in a valued lattice `L` (`[w694147 L]`). |
+| `w560912 L` | [`P/M81685.lean#L13-L20`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M81685.lean#L13-L20) | Space of antitone $\mathbb{R}$-filtrations `x.step : ℝ → L` in a valued lattice `L` (`[w694147 L]`). |
 | `w570824` | [`P/M77897.lean#L16-L19`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L16-L19) | Submultiplicativity / Harder–Narasimhan tensor inequality: $x.\mathrm{step}(a) \sqcap y.\mathrm{step}(b) \le (x \boxplus_2 y).\mathrm{step}(a + b)$. |
 | `w112386` | [`P/M77897.lean#L21-L23`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L21-L23) | Rigidity / equality criterion: if $x.\mathrm{step}(a) \le y.\mathrm{step}(a)$ for all $a$ and $y.\mathrm{v463997} \le x.\mathrm{v463997}$, then $x = y$. |
 | `w044329` | [`P/M77897.lean#L25-L27`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f/Arithmetic/project-zeros/src/P/M77897.lean#L25-L27) | Characterization of `x ⊞₂ y = z` via filtration subadditivity and degree bound $z.\mathrm{v463997} \le x.\mathrm{v463997} + y.\mathrm{v463997}$. |

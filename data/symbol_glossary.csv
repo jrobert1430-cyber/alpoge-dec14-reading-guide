@@ -15,7 +15,7 @@ v424760,Arithmetic/project-zeros/src/Q/M01956.lean,13-17,def,Key-injectivity inv
 w331293,Arithmetic/project-zeros/src/Q/M01956.lean,18-20,def,Existence of a depth <= (u+1)^2 hypercube comparator network certifying monotone key-injectivity
 w412903,Arithmetic/project-zeros/src/P/M00010.lean,28-29,def,Cut/interior re-indexing map on Fin 4 -> V parameterized by horizontal/vertical cut (row : Bool)
 w936140,Arithmetic/project-zeros/src/P/M00010.lean,33-42,lemma,Factorization of sums over (Fin 4 -> V) into cut and interior sums
-w560912,Arithmetic/project-zeros/src/P/M77897.lean,14-16,type,Space of antitone R-filtrations x.step : R -> L in a continuous valued modular lattice [w694147 L]
+w560912,Arithmetic/project-zeros/src/P/M81685.lean,13-20,structure,Space of antitone R-filtrations x.step : R -> L in a continuous valued modular lattice [w694147 L]
 w570824,Arithmetic/project-zeros/src/P/M77897.lean,16-19,theorem,Harder-Narasimhan inf-convolution inequality: x.step a inf y.step b <= (x boxplus_2 y).step (a + b)
 w112386,Arithmetic/project-zeros/src/P/M77897.lean,21-23,theorem,Rigidity criterion: pointwise <= and reverse degree inequality imply x = y
 w044329,Arithmetic/project-zeros/src/P/M77897.lean,25-27,theorem,Characterization of x boxplus_2 y = z via subadditivity and degree bound

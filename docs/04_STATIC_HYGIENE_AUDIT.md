@@ -11,13 +11,13 @@ The repository contains 15 standalone Lake projects (`project-01` through `proje
 
 | Metric | Raw Total (15 Projects) | Deduplicated (SHA-256) | Notes |
 |---|---:|---:|---|
-| `.lean` files | `100,481` | **`39,600`** (`39.4%`) | ~60% is cross-project duplication of `P/`/`Q/`/`R/` |
-| Lines of Lean | `14,588,931` | **`6,004,532`** (`41.2%`) | `38,859` unique in `P/`, `119` in `Q/`, `498` in `R/`, `107` in `Statements/` |
-| Source size | `793.7 MB` (`756.9 MiB`) | **`333.6 MB` (`318.1 MiB`)** | Matches the 14 compressed tarballs (`225 MB`) |
+| `.lean` files | `100,481` | **`39,600`** (`39.4%`) | `38,859` unique in `P/`, `119` in `Q/`, `498` in `R/`, `107` in `Statements/`, plus `17` top-level `Main.lean`/`Main2.lean` |
+| Lines of Lean | `14,588,931` | **`6,004,532`** (`41.2%`) | ~59% of raw lines are cross-project duplication |
+| Source size | `793.7 MB` (`756.9 MiB`) | **`333.6 MB` (`318.1 MiB`)** | Uncompressed unique Lean source (14 release tarballs total `225 MB` gzip-compressed) |
 
 ### Cross-Project Module Overlap
 
-Comparing `src/` relative module paths across the four flagship projects (`project-zeros`, `project-11`, `project-06`, `project-zilber-pink`) shows **`1,844` shared module paths** (spanning `P/` and `Q/`, including `P/M91195.lean`, `P/M32970.lean`, `P/M22157.lean`, `P/M00010.lean`, `Q/M01956.lean`, `P/M77897.lean`, `P/M65838.lean`, `P/M59184.lean`, `P/M07851.lean`, and `P/M74735.lean`). Of these, `71` files are strictly byte-identical across all four projects; the remaining shared modules differ only by `project-zeros`'s Lean 4.34 `module` / `public import` / `@[expose] public section` headers.
+Comparing `src/` relative module paths across the four flagship projects (`project-zeros`, `project-11`, `project-06`, `project-zilber-pink`) shows **`1,844` shared module paths** (spanning `P/` and `Q/`, including `P/M91195.lean`, `P/M32970.lean`, `P/M22157.lean`, `P/M00010.lean`, `Q/M01956.lean`, `P/M77897.lean`, `P/M65838.lean`, `P/M59184.lean`, `P/M07851.lean`, and `P/M74735.lean`). Of these, `71` files are strictly byte-identical across all four projects, `3` differ only in Lean 4.34 `module` / `public import` / `@[expose] public section` headers, and the remaining `1,770` differ in their proof bodies as well (e.g., `P/M00010.lean` is 177 lines in `project-zeros` and `project-zilber-pink` vs. 159 lines in `project-11`, with rewritten proof steps).
 
 ---
 
